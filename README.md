@@ -7,7 +7,8 @@ applications. It was originally created by Zendesk and is intended to provide a
 simple pub/sub interface over WebSockets (using engine.io) with tools for
 presence, streams, and message persistence.
 
-> You can find a Chinese translation of this README in [README_zh.md](README_zh.md).
+
+> **[中文文檔 (Traditional Chinese)](README_zh.md)**
 
 ## Features
 
