@@ -54,3 +54,6 @@ package-lock.json
 # Ignore any temporary files
 *.tmp
 *.swp
+
+# 個人用上傳指令，不需進版本控制
+上傳指令.txt

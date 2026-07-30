@@ -1,5 +1,8 @@
 # Radar
 
+> ⚠️ 本專案已封存，不再維護。最後更新：2026 年 3 月。
+> 本專案為第三方開源專案 [Zendesk/radar](https://github.com/zendesk/radar) 的原封本機備份，非自行開發修改。
+
 **Realtime apps with a high level API based on [engine.io](https://github.com/socketio/engine.io)**
 
 This repository contains the Radar server implementation for building real-time
